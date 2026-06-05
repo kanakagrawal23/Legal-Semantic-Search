@@ -1,0 +1,46 @@
+# ── Secrets — NEVER commit these ─────────────────────────────────────────────
+.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── ChromaDB (vector database — generated locally, too large for GitHub) ──────
+data/chroma_db/
+
+# ── PDFs (your judgements — large files, keep local) ─────────────────────────
+data/judgements/*.pdf
+
+# ── ML model cache (downloaded automatically on first run) ───────────────────
+.cache/
+models/
+sentence_transformers_cache/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
