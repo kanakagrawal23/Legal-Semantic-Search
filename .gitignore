@@ -1,4 +1,9 @@
 # ── Secrets — NEVER commit these ─────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+venv/
+__pycache__/
+
 .env
 
 # ── Python ────────────────────────────────────────────────────────────────────
@@ -20,7 +25,7 @@ env/
 ENV/
 
 # ── ChromaDB (vector database — generated locally, too large for GitHub) ──────
-data/chroma_db/
+data/faiss_index/
 
 # ── PDFs (your judgements — large files, keep local) ─────────────────────────
 data/judgements/*.pdf

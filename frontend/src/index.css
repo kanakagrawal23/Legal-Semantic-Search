@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0f0f1a] text-gray-100 font-sans antialiased;
+  }
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-[#1a1a2e] border border-white/10 rounded-xl;
+  }
+  .gold-border-left {
+    border-left: 3px solid #c9a84c;
+  }
+  .chip {
+    @apply text-xs px-3 py-1 rounded-full border border-white/15 text-gray-400
+           hover:border-gold hover:text-gold cursor-pointer transition-all duration-150;
+  }
+  .chip.active {
+    @apply bg-gold/10 border-gold text-gold;
+  }
+}
