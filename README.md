@@ -216,4 +216,4 @@ Legal-Semantic-Search/
 ## 👨‍💻 Author
 
 **Kanak Agrawal**
-[GitHub](https://github.com/kanakagrawal23) · [LinkedIn](https://linkedin.com/in/kanakagrawal23)
+[GitHub](https://github.com/kanakagrawal23) · [LinkedIn](https://linkedin.com/in/agrawalkanak23)
